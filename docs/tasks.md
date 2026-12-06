@@ -6,10 +6,10 @@ jalankan `npm run lint` dan `npm run build`, lalu centang tugasnya.
 - [x] 1. Setup Prisma 7 dan koneksi ke PostgreSQL lokal (database nextopen).
      Baca dokumentasi Prisma 7 dulu. Buat model Note sesuai design.md,
      jalankan migrasi. Selesai bila tabel Note terlihat di DBeaver.
-- [ ] 2. Buat lib/prisma.ts (satu instance Prisma Client).
-- [ ] 3. Setup token desain di Tailwind dan font. Baca design-system.md
+- [x] 2. Buat lib/prisma.ts (satu instance Prisma Client).
+- [x] 3. Setup token desain di Tailwind dan font. Baca design-system.md
      dan desain-ui.md. Selesai bila warna dan font terpakai di halaman.
-- [ ] 4. Layout dasar dan navbar sederhana.
+- [x] 4. Layout dasar dan navbar sederhana.
 - [ ] 5. Halaman daftar catatan, terbaru di atas, dengan pesan kosong
      yang ramah. Selesai bila data dari database tampil.
 - [ ] 6. Tambah catatan: form (NoteForm), Server Action, validasi judul
