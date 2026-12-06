@@ -36,3 +36,26 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## Aturan project ini
+
+### Bahasa
+
+- Balas dalam bahasa Indonesia.
+- Nama variabel, fungsi, dan komentar kode pakai bahasa Inggris.
+
+### Dokumen acuan
+
+- `docs/prd.md`: apa yang dibuat dan batasan scope
+- `docs/design.md`: stack, struktur folder, model data, pola kode , terapkan best practice dan clean code
+- `docs/tasks.md`: daftar tugas berurutan
+- Khusus tugas UI, Baca di `docs/desain-ui.md`
+
+### Cara kerja
+
+1. Baca `docs/prd.md` dan `docs/design.md` sebelum mulai.
+2. Kerjakan satu tugas dari `docs/tasks.md` per permintaan, sesuai urutan.
+3. Setelah selesai, jalankan `npm run lint` dan `npm run build`, lalu centang tugasnya.
+4. Jangan menambah dependency baru tanpa bertanya dulu.
+5. Jangan mengubah file di luar cakupan tugas.
+6. Kalau spesifikasi tidak jelas, tanya, jangan menebak.
