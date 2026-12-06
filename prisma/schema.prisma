@@ -1,0 +1,19 @@
+// Prisma schema for nextopen.
+// The database connection URL lives in prisma7.config.ts (Prisma 7 requirement).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Note {
+  id        Int      @id @default(autoincrement())
+  title     String   @db.VarChar(100)
+  content   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

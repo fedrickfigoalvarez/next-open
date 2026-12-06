@@ -1,9 +1,9 @@
-# Design: RezCRUD
+# Design: nextopen
 
 ## Stack
 
 - Next.js (App Router) + TypeScript, versi sesuai package.json
-- Prisma 7 + PostgreSQL lokal (database: rezcrud)
+- Prisma 7 + PostgreSQL lokal (database: nextopen)
 - Tailwind CSS
 - Tanpa library UI tambahan
 

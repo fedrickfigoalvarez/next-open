@@ -1,9 +1,9 @@
-# Tasks: RezCRUD
+# Tasks: nextopen
 
 Aturan: kerjakan satu tugas per permintaan, sesuai urutan. Setelah selesai
 jalankan `npm run lint` dan `npm run build`, lalu centang tugasnya.
 
-- [ ] 1. Setup Prisma 7 dan koneksi ke PostgreSQL lokal (database rezcrud).
+- [x] 1. Setup Prisma 7 dan koneksi ke PostgreSQL lokal (database nextopen).
      Baca dokumentasi Prisma 7 dulu. Buat model Note sesuai design.md,
      jalankan migrasi. Selesai bila tabel Note terlihat di DBeaver.
 - [ ] 2. Buat lib/prisma.ts (satu instance Prisma Client).
