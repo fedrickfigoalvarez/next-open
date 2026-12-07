@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "RezCRUD",
+  title: "RezNote",
   description: "Aplikasi sederhana untuk mengelola catatan.",
 };
 
@@ -19,7 +19,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="id" className={`${inter.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-background text-body">
         <Navbar />
-        <main className="mx-auto flex w-full max-w-[1200px] flex-1 flex-col px-4 py-8 sm:px-6">
+        <main className="mx-auto flex w-full max-w-300 flex-1 flex-col px-4 py-8 sm:px-6">
           {children}
         </main>
       </body>

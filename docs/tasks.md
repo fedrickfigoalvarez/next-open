@@ -10,12 +10,12 @@ jalankan `npm run lint` dan `npm run build`, lalu centang tugasnya.
 - [x] 3. Setup token desain di Tailwind dan font. Baca design-system.md
      dan desain-ui.md. Selesai bila warna dan font terpakai di halaman.
 - [x] 4. Layout dasar dan navbar sederhana.
-- [ ] 5. Halaman daftar catatan, terbaru di atas, dengan pesan kosong
+- [x] 5. Halaman daftar catatan, terbaru di atas, dengan pesan kosong
      yang ramah. Selesai bila data dari database tampil.
-- [ ] 6. Tambah catatan: form (NoteForm), Server Action, validasi judul
+- [x] 6. Tambah catatan: form (NoteForm), Server Action, validasi judul
      di server dengan error jelas di form.
-- [ ] 7. Halaman detail catatan.
-- [ ] 8. Edit catatan: pakai ulang NoteForm.
-- [ ] 9. Hapus catatan dengan konfirmasi (DeleteButton).
-- [ ] 10. Rapikan: cek tampilan mobile, lint, build. Cocokkan dengan
+- [x] 7. Halaman detail catatan.
+- [x] 8. Edit catatan: pakai ulang NoteForm.
+- [x] 9. Hapus catatan dengan konfirmasi (DeleteButton).
+- [x] 10. Rapikan: cek tampilan mobile, lint, build. Cocokkan dengan
       kriteria selesai di prd.md.
