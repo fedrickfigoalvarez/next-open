@@ -2,11 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 
-export const metadata: Metadata = {
-  title: "Tentang | Rez-Note",
-  description: "Tentang Rez-Note, aplikasi sederhana untuk mengelola catatan.",
-};
-
 const features = [
   {
     title: "Buat catatan",
